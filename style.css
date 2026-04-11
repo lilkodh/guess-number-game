@@ -1,0 +1,82 @@
+.container{
+    margin: auto;
+    text-align: center;
+    border: rgb(255, 200, 0) solid 10px;
+    height:500px;
+    border-radius: 400px ;
+    background: linear-gradient(45deg, #000000, #1a1a1a, #ff4500);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    box-shadow:0px 0px 80px rgb(0, 255, 0);
+    width:400px;
+    
+}
+html{
+    background-color: #000000;
+}
+h1{
+    border: solid rgb(70, 32, 32) 10px;
+    background-color: ;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff0000, #ffae00);
+    
+}
+.butt{
+    border:solid rgba(255, 255, 255, 0.3);
+    margin:auto;
+    width:250px;
+    height: 250px;
+    background: linear-gradient(45deg, #ffae00, #00ff00, #ff0000);
+    border-radius: 50px;
+    box-shadow: 0px 0px 80px rgb(255, 255, 0);
+    margin-top: 20%;
+}
+
+#check{
+    border: 3px solid #00ff00;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #ff0000, #ffae00);
+    color: #ffffff;
+    font-size: 80%;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff0000, 0 0 30px #ffae00, 0 0 50px #00ff00;
+}
+
+#again{
+    border: 3px solid #ffff00;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #00ff00, #000000);
+    color: #ffffff;
+    font-size: 80%;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00ff00, 0 0 30px #ff0000, 0 0 50px #ffff00;
+    margin-left:10%;
+}
+
+#check:hover{
+    background: linear-gradient(45deg, #000000, #ff0000, #ffae00);
+    color: #ffffff;
+    margim:30px;
+    box-shadow: 0 0 30px #ff0000, 0 0 50px #ffae00, 0 0 70px #00ff00;
+}
+
+#again:hover{
+    background: linear-gradient(45deg, #000000, #00ff00, #ffae00);
+    color: #ffffff;
+    margim:30px;
+    box-shadow: 0 0 30px #00ff00, 0 0 50px #ff0000, 0 0 70px #ffff00;
+    
+}
+
+#input{
+    margin-top:30%;
+    border: rgb(255, 255, 0) double;
+    border-radius:20px;
+    background-color: transparent;
+    box-shadow: 0px 0px 60px #00ff00;
+    font-size: 15px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#buttonss{
+    margin-top:20px;
+}
